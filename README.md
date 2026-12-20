@@ -21,6 +21,10 @@
 5. Operational dashboard and monthly/category/team analysis
 6. CSV/XLSX/PDF reporting
 
+## AI-assisted development
+
+OpsLens is developed with support from ChatGPT and Claude, combined with the maintainer's practical MIS and operations knowledge. The repository—not an individual chat—is the source of truth for project requirements and decisions. See [AI-assisted development & project knowledge](docs/ai-assisted-development.md). Core app workflows do not require an AI provider or API key.
+
 ## Architecture
 
 See [Architecture](docs/architecture.md), [Data model](docs/data-model.md), and [SLA policy specification](docs/sla-policy.md).
@@ -42,7 +46,7 @@ npm run build
 
 ## Status
 
-The repository currently contains the initial architecture and application scaffold. The first release is not production-ready. XLSX import, business-hours SLA, pause/resume events, persistence, authentication and advanced reporting remain on the roadmap.
+The repository contains an early MVP scaffold with a sample dashboard, CSV import/export, an initial SLA evaluation engine, documentation and tests. It is not production-ready. Priority improvements include robust import mapping and row-level validation, configurable exclusion conditions and open-case handling in the UI, XLSX support, stronger regression coverage, accessibility and performance review. Business-hours SLA, pause/resume events, persistence, authentication and advanced reporting remain later-stage work.
 
 ## Licence
 
